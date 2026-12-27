@@ -149,12 +149,6 @@ http://localhost:3000
 - Payment verification.
 - Environment-based configuration for third-party credentials.
 
-## 💡 Future Improvements
-
-- Improve responsive design across all devices.
-- Add additional bicycle filtering and sorting options.
-- Enhance product recommendations.
-- Improve application performance and security.
 
 ## 👨‍💻 Author
 
